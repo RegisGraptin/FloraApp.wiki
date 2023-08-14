@@ -12,6 +12,10 @@ A farmer would like to have a small lend for his business. He will first connect
 
 
 
+# Workflow
+
+<img width="2048" alt="Flora FigJam" src="https://github.com/RegisGraptin/FloraApp/assets/22835269/26397774-b0f2-41a4-ad52-dbdff627bcf3">
+
 
 
 
