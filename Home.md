@@ -1,0 +1,22 @@
+# Flora
+
+Flora is a micro-lending app for rural smallholders without bank accounts to get short term loans without providing predatory collaterals.
+
+## Product vision
+
+A NGO will create a DAO where they can dedide how to handle the funds.
+
+A farmer would like to have a small lend for his business. He will first connect on our mobile app using his phone number. Then, he will verify his account by doing a KYC and by providing a proof of his land. When validated, he can create a request to the DAO explaining why he needs a loan, how much and for how many days.
+
+
+
+
+
+
+
+
+## Resources
+
+Built at EthGlobal Paris 2023: 
+- https://github.com/RegisGraptin/ETHGlobalParis2023
+- https://ethglobal.com/showcase/flora-app-nqkw0
